@@ -1,0 +1,18 @@
+{
+  "appName": "Trabazón",
+  "tagline": "La carretera en vivo, contada por quien la maneja",
+  "neverWhileDriving": "Nunca reportes manejando",
+  "status": { "fluido": "Fluido", "lento": "Lento", "detenido": "Detenido", "cerrado": "Cerrado", "sin_datos": "Sin datos" },
+  "statusHint": { "fluido": "Sin reportes vigentes. Pasa tranquilo.", "lento": "Tráfico u obras. Avanza, pero despacio.", "detenido": "Accidente. Mejor busca otra ruta.", "cerrado": "Deslave o cierre. No se puede pasar.", "sin_datos": "Nadie ha reportado todavía." },
+  "reportType": { "accidente": "Accidente", "trafico": "Tráfico", "deslave": "Deslave", "obra": "Obra", "cierre": "Cierre", "despejado": "Despejado" },
+  "confidence": { "reportado": "Reportado", "confirmado": "Confirmado" },
+  "segmentShort": "T{n}",
+  "segment": "Tramo {n}",
+  "minutesAgo": "hace {n} min",
+  "justNow": "ahora mismo",
+  "chorritos": "Chorritos",
+  "chorritosShort": "Ch",
+  "language": "Idioma",
+  "loading": "Cargando…",
+  "error": "Algo salió mal. Intenta de nuevo."
+}

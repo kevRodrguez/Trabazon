@@ -1,0 +1,18 @@
+{
+  "appName": "Jammed",
+  "tagline": "The road, live, told by the people driving it",
+  "neverWhileDriving": "Never report while driving",
+  "status": { "fluido": "Flowing", "lento": "Slow", "detenido": "Stopped", "cerrado": "Closed", "sin_datos": "No data" },
+  "statusHint": { "fluido": "No active reports. Drive on.", "lento": "Traffic or roadwork. Moving, but slowly.", "detenido": "Crash. Better find another route.", "cerrado": "Landslide or closure. No way through.", "sin_datos": "Nobody has reported yet." },
+  "reportType": { "accidente": "Crash", "trafico": "Traffic", "deslave": "Landslide", "obra": "Roadwork", "cierre": "Closure", "despejado": "All clear" },
+  "confidence": { "reportado": "Reported", "confirmado": "Confirmed" },
+  "segmentShort": "S{n}",
+  "segment": "Segment {n}",
+  "minutesAgo": "{n} min ago",
+  "justNow": "just now",
+  "chorritos": "Chorritos",
+  "chorritosShort": "Ch",
+  "language": "Language",
+  "loading": "Loading…",
+  "error": "Something went wrong. Try again."
+}
