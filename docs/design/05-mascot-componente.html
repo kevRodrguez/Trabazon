@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<title>Personaje de estado</title>
+<script src="ee2a1af4-c215-46fd-8369-7f81e84bc1f0"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: {{px}}; height: {{px}}; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{isFluido}}" hint-placeholder-val="{{ true }}">
+<svg sc-camel-view-box="0 0 100 100" width="100%" height="100%" role="img" aria-label="Fluido: personaje verde feliz">
+<circle cx="50" cy="52" r="44" fill="#2BC46B"></circle>
+<circle cx="27" cy="60" r="5" fill="#FF8FB1" opacity="0.7"></circle>
+<circle cx="73" cy="60" r="5" fill="#FF8FB1" opacity="0.7"></circle>
+<path d="M29 47q7 -8 14 0" stroke="#1A1613" stroke-width="4.5" fill="none" stroke-linecap="round"></path>
+<path d="M57 47q7 -8 14 0" stroke="#1A1613" stroke-width="4.5" fill="none" stroke-linecap="round"></path>
+<path d="M36 62q14 15 28 0" stroke="#1A1613" stroke-width="4.5" fill="none" stroke-linecap="round"></path>
+</svg>
+</sc-if>
+<sc-if value="{{isLento}}" hint-placeholder-val="{{ false }}">
+<svg sc-camel-view-box="0 0 100 100" width="100%" height="100%" role="img" aria-label="Lento: personaje amarillo aburrido">
+<path d="M12 42 Q12 18 31 22 Q50 6 69 22 Q88 18 88 42 L88 76 Q88 93 71 93 L29 93 Q12 93 12 76 Z" fill="#FFC53D"></path>
+<path d="M28 52q8 6 16 0" stroke="#1A1613" stroke-width="4.5" fill="none" stroke-linecap="round"></path>
+<path d="M56 52q8 6 16 0" stroke="#1A1613" stroke-width="4.5" fill="none" stroke-linecap="round"></path>
+<path d="M40 72h20" stroke="#1A1613" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M82 30q4 8 0 12q-4 -4 0 -12z" fill="#3D8BFF"></path>
+</svg>
+</sc-if>
+<sc-if value="{{isDetenido}}" hint-placeholder-val="{{ false }}">
+<svg sc-camel-view-box="0 0 100 100" width="100%" height="100%" role="img" aria-label="Detenido: personaje naranja molesto">
+<rect x="9" y="11" width="82" height="82" rx="20" fill="#FF6B2C"></rect>
+<path d="M26 38l17 7" stroke="#1A1613" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M74 38l-17 7" stroke="#1A1613" stroke-width="4.5" stroke-linecap="round"></path>
+<circle cx="36" cy="54" r="5" fill="#1A1613"></circle>
+<circle cx="64" cy="54" r="5" fill="#1A1613"></circle>
+<path d="M38 76q12 -8 24 0" stroke="#1A1613" stroke-width="4.5" fill="none" stroke-linecap="round"></path>
+</svg>
+</sc-if>
+<sc-if value="{{isCerrado}}" hint-placeholder-val="{{ false }}">
+<svg sc-camel-view-box="0 0 100 100" width="100%" height="100%" role="img" aria-label="Cerrado: personaje rojo asustado">
+<polygon points="34,6 66,6 94,34 94,66 66,94 34,94 6,66 6,34" fill="#FF3B4E"></polygon>
+<circle cx="35" cy="44" r="11" fill="#FFFFFF"></circle>
+<circle cx="65" cy="44" r="11" fill="#FFFFFF"></circle>
+<circle cx="37" cy="46" r="5" fill="#1A1613"></circle>
+<circle cx="63" cy="46" r="5" fill="#1A1613"></circle>
+<ellipse cx="50" cy="72" rx="8" ry="10" fill="#1A1613"></ellipse>
+</svg>
+</sc-if>
+<sc-if value="{{isSinDatos}}" hint-placeholder-val="{{ false }}">
+<svg sc-camel-view-box="0 0 100 100" width="100%" height="100%" role="img" aria-label="Sin datos: personaje gris dormido">
+<path d="M22 82 Q6 82 8 64 Q10 48 28 50 Q30 28 51 28 Q70 28 74 46 Q93 44 93 64 Q93 82 75 82 Z" fill="#CFC8BA"></path>
+<path d="M32 62h12" stroke="#1A1613" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M57 62h12" stroke="#1A1613" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M44 72q6 3 12 0" stroke="#1A1613" stroke-width="4" fill="none" stroke-linecap="round"></path>
+<path d="M78 14h10l-10 12h10" stroke="#1A1613" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;status&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;fluido&quot;,&quot;lento&quot;,&quot;detenido&quot;,&quot;cerrado&quot;,&quot;sin_datos&quot;],&quot;default&quot;:&quot;fluido&quot;},&quot;size&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:120,&quot;min&quot;:24,&quot;max&quot;:400},&quot;$preview&quot;:{&quot;width&quot;:120,&quot;height&quot;:120}}">
+class Component extends DCLogic {
+  renderVals() {
+    const s = this.props.status ?? 'fluido';
+    const size = this.props.size ?? 120;
+    return {
+      px: size + 'px',
+      isFluido: s === 'fluido',
+      isLento: s === 'lento',
+      isDetenido: s === 'detenido',
+      isCerrado: s === 'cerrado',
+      isSinDatos: s === 'sin_datos'
+    };
+  }
+}
+</script>
+
+
+</body></html>

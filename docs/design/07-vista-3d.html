@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8">
+<title>Los Chorros en 3D</title>
+<script src="82e4e0ba-8786-4040-86b3-4b65d53edad6"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGHInHWVyNJtvI.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGGInHWVyNJtvI.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("ff7f3352-baba-4539-87d4-e503a9a87b77") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGHInHWVyNJtvI.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGGInHWVyNJtvI.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("ff7f3352-baba-4539-87d4-e503a9a87b77") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("a72c19d2-d5ad-4b09-9d42-0be4d507661c") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("2c70d6b3-50fe-432b-a7f9-1f40fc6472f8") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("542a57af-009b-4ada-95ee-2f27cd89033c") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("04b4e78c-0a1e-4070-a3c0-d54ce299dcaf") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("82e4e535-b4a6-4c94-a699-a36d45263a1a") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fac4bb41-bebc-4b56-94a6-ab36682f85e6") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("1a55d374-cd8e-4ed8-a21f-0cf3e84f3124") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("a72c19d2-d5ad-4b09-9d42-0be4d507661c") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("2c70d6b3-50fe-432b-a7f9-1f40fc6472f8") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("542a57af-009b-4ada-95ee-2f27cd89033c") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("04b4e78c-0a1e-4070-a3c0-d54ce299dcaf") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("82e4e535-b4a6-4c94-a699-a36d45263a1a") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fac4bb41-bebc-4b56-94a6-ab36682f85e6") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("1a55d374-cd8e-4ed8-a21f-0cf3e84f3124") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("a72c19d2-d5ad-4b09-9d42-0be4d507661c") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("2c70d6b3-50fe-432b-a7f9-1f40fc6472f8") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("542a57af-009b-4ada-95ee-2f27cd89033c") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("04b4e78c-0a1e-4070-a3c0-d54ce299dcaf") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("82e4e535-b4a6-4c94-a699-a36d45263a1a") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fac4bb41-bebc-4b56-94a6-ab36682f85e6") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("1a55d374-cd8e-4ed8-a21f-0cf3e84f3124") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("a72c19d2-d5ad-4b09-9d42-0be4d507661c") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("2c70d6b3-50fe-432b-a7f9-1f40fc6472f8") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("542a57af-009b-4ada-95ee-2f27cd89033c") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("04b4e78c-0a1e-4070-a3c0-d54ce299dcaf") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("82e4e535-b4a6-4c94-a699-a36d45263a1a") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fac4bb41-bebc-4b56-94a6-ab36682f85e6") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("1a55d374-cd8e-4ed8-a21f-0cf3e84f3124") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0}
+a{color:#1A1613}a:hover{color:#000}
+button{font-family:inherit;cursor:pointer}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bob{animation:bob 2.4s ease-in-out infinite}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #1A1613; color: #1A1613; font-family: Inter, system-ui, sans-serif">
+
+<div style="position: absolute; left: 0; right: 0; top: 64px; height: 436px; overflow: hidden">
+<div style="position: absolute; inset: 0; transform: scale({{zoom}}); transform-origin: {{origin}}; transition: transform 0.45s ease">
+<svg sc-camel-view-box="0 0 358 400" width="100%" height="100%" style="display: block" role="img" aria-label="Carretera Los Chorros en 3D, cinco tramos coloreados por estado">
+<polygon points="60,135 140,40 220,115" fill="#3B5A45"></polygon>
+<polygon points="170,115 262,28 350,125" fill="#2F4A3A"></polygon>
+<polygon points="0,400 0,120 42,92 86,168 62,300 46,400" fill="#2F4A3A"></polygon>
+<polygon points="358,400 358,96 318,70 290,140 314,262 328,400" fill="#27402F"></polygon>
+<path d="M180 400 C 190 360, 290 340, 270 300" stroke="#C8F23C" stroke-width="80" fill="none" stroke-linecap="round" opacity="{{g1}}"></path>
+<path d="M270 300 C 255 265, 100 270, 95 235" stroke="#C8F23C" stroke-width="64" fill="none" stroke-linecap="round" opacity="{{g2}}"></path>
+<path d="M95 235 C 90 205, 250 200, 245 170" stroke="#C8F23C" stroke-width="52" fill="none" stroke-linecap="round" opacity="{{g3}}"></path>
+<path d="M245 170 C 242 145, 140 145, 145 122" stroke="#C8F23C" stroke-width="40" fill="none" stroke-linecap="round" opacity="{{g4}}"></path>
+<path d="M145 122 C 148 104, 210 100, 205 84" stroke="#C8F23C" stroke-width="30" fill="none" stroke-linecap="round" opacity="{{g5}}"></path>
+<path d="M180 400 C 190 360, 290 340, 270 300" stroke="#F7F1E3" stroke-width="64" fill="none" stroke-linecap="round"></path>
+<path d="M270 300 C 255 265, 100 270, 95 235" stroke="#F7F1E3" stroke-width="50" fill="none" stroke-linecap="round"></path>
+<path d="M95 235 C 90 205, 250 200, 245 170" stroke="#F7F1E3" stroke-width="39" fill="none" stroke-linecap="round"></path>
+<path d="M245 170 C 242 145, 140 145, 145 122" stroke="#F7F1E3" stroke-width="28" fill="none" stroke-linecap="round"></path>
+<path d="M145 122 C 148 104, 210 100, 205 84" stroke="#F7F1E3" stroke-width="19" fill="none" stroke-linecap="round"></path>
+<path d="M180 400 C 190 360, 290 340, 270 300" stroke="#2BC46B" stroke-width="54" fill="none" stroke-linecap="round"></path>
+<path d="M270 300 C 255 265, 100 270, 95 235" stroke="#2BC46B" stroke-width="41" fill="none" stroke-linecap="round"></path>
+<path d="M95 235 C 90 205, 250 200, 245 170" stroke="#FF6B2C" stroke-width="31" fill="none" stroke-linecap="round"></path>
+<path d="M245 170 C 242 145, 140 145, 145 122" stroke="#FFC53D" stroke-width="21" fill="none" stroke-linecap="round"></path>
+<path d="M145 122 C 148 104, 210 100, 205 84" stroke="#CFC8BA" stroke-width="13" fill="none" stroke-linecap="round"></path>
+<path d="M180 400 C 190 360, 290 340, 270 300 C 255 265, 100 270, 95 235 C 90 205, 250 200, 245 170 C 242 145, 140 145, 145 122 C 148 104, 210 100, 205 84" stroke="#1A1613" stroke-width="2" stroke-dasharray="7 9" fill="none" opacity="0.45"></path>
+<circle cx="122" cy="226" r="18" fill="#3D8BFF" opacity="0.25"></circle>
+<circle cx="122" cy="226" r="8" fill="#3D8BFF" stroke="#FFFFFF" stroke-width="3"></circle>
+</svg>
+<div class="bob" style="position: absolute; left: 41%; top: 36%; width: 44px; height: 44px">
+<dc-import name="Mascot" status="detenido" size="{{ 44 }}" hint-size="44px,44px"></dc-import>
+</div>
+<div class="bob" style="position: absolute; left: 48.5%; top: 23%; width: 38px; height: 38px">
+<dc-import name="Mascot" status="lento" size="{{ 38 }}" hint-size="38px,38px"></dc-import>
+</div>
+<sc-for list="{{segs}}" as="s" hint-placeholder-count="5">
+<button sc-camel-on-click="{{s.pick}}" aria-label="Ver {{s.name}}" style="position: absolute; left: {{s.left}}; top: {{s.top}}; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; border: none; background: transparent; padding: 0; display: flex; align-items: center; justify-content: center">
+<span style="width: {{s.dot}}; height: {{s.dot}}; border-radius: 50%; background: {{s.pinBg}}; color: {{s.pinFg}}; border: 2.5px solid #F7F1E3; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">{{s.num}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+
+<div style="position: absolute; left: 16px; right: 16px; top: 12px; display: flex; align-items: center; gap: 10px">
+<a href="Main.dc.html" aria-label="Volver al tablero" style="width: 48px; height: 48px; border-radius: 16px; background: #F7F1E3; border: 2.5px solid #1A1613; display: flex; align-items: center; justify-content: center; flex: none">
+<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="#1A1613" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+</a>
+<div style="flex: 1; color: #F7F1E3">
+<div style="font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #C8F23C">VISTA 3D · DATOS DE EJEMPLO</div>
+<div style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 22px; line-height: 1">Los Chorros</div>
+</div>
+</div>
+
+<div style="position: absolute; right: 16px; top: 250px; display: flex; flex-direction: column; gap: 8px">
+<button sc-camel-on-click="{{zoomIn}}" aria-label="Acercar" style="width: 48px; height: 48px; border-radius: 16px; background: #F7F1E3; border: 2.5px solid #1A1613; box-shadow: 0 3px 0 #000000; padding: 0; display: flex; align-items: center; justify-content: center">
+<svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#1A1613" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+<button sc-camel-on-click="{{zoomOut}}" aria-label="Alejar" style="width: 48px; height: 48px; border-radius: 16px; background: #F7F1E3; border: 2.5px solid #1A1613; box-shadow: 0 3px 0 #000000; padding: 0; display: flex; align-items: center; justify-content: center">
+<svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#1A1613" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg></button>
+<button sc-camel-on-click="{{follow}}" aria-label="Seguirme" aria-pressed="{{followPressed}}" style="width: 48px; height: 48px; border-radius: 16px; background: {{followBg}}; border: 2.5px solid #1A1613; box-shadow: 0 3px 0 #000000; padding: 0; display: flex; align-items: center; justify-content: center">
+<svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="none" stroke="{{followFg}}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 21l8-4 8 4z"></path></svg></button>
+<button sc-camel-on-click="{{reset}}" aria-label="Ver toda la carretera" style="width: 48px; height: 48px; border-radius: 16px; background: #C8F23C; border: 2.5px solid #1A1613; box-shadow: 0 3px 0 #000000; padding: 0; display: flex; align-items: center; justify-content: center">
+<svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#1A1613" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path></svg></button>
+</div>
+
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 344px; background: #F7F1E3; border-top: 2.5px solid #1A1613; border-radius: 32px 32px 0 0; padding: 14px 16px 20px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; gap: 6px">
+<sc-for list="{{segs}}" as="s" hint-placeholder-count="5">
+<button sc-camel-on-click="{{s.pick}}" aria-pressed="{{s.pressed}}" style="flex: 1; height: 44px; border-radius: 14px; border: 2.5px solid #1A1613; background: {{s.chipBg}}; color: {{s.chipFg}}; font-weight: 800; font-size: 14px; padding: 0">{{s.short}}</button>
+</sc-for>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<div style="width: 64px; height: 64px; border-radius: 20px; background: {{cur.soft}}; border: 2.5px solid #1A1613; display: flex; align-items: center; justify-content: center; flex: none">
+<dc-import name="Mascot" status="{{cur.status}}" size="{{ 52 }}" hint-size="52px,52px"></dc-import>
+</div>
+<div style="flex: 1; min-width: 0">
+<div style="font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 26px; line-height: 1">{{cur.name}}</div>
+<div style="font-size: 13px; color: #5A5249">{{cur.where}}</div>
+</div>
+<div style="font-size: 13px; font-weight: 800; padding: 6px 12px; border-radius: 999px; background: {{cur.color}}; border: 2px solid #1A1613">{{cur.label}}</div>
+</div>
+<sc-if value="{{cur.hasReport}}" hint-placeholder-val="{{ true }}">
+<div style="background: #FFFFFF; border: 2.5px solid #1A1613; border-radius: 20px; padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; box-shadow: 0 3px 0 #1A1613">
+<div style="min-width: 0">
+<div style="font-weight: 800; font-size: 15px">{{cur.report}}</div>
+<div style="font-size: 13px; color: #5A5249">{{cur.meta}}</div>
+</div>
+<button style="flex: none; height: 44px; padding: 0 12px; border-radius: 14px; background: #1A1613; color: #F7F1E3; border: none; font-weight: 700; font-size: 13px">¿Sigue ahí?</button>
+</div>
+</sc-if>
+<sc-if value="{{cur.noReport}}" hint-placeholder-val="{{ false }}">
+<div style="background: #FFFFFF; border: 2.5px dashed #1A1613; border-radius: 20px; padding: 16px 14px; font-size: 14px; font-weight: 600; color: #3A332C">Nadie ha reportado nada aquí en la última hora.</div>
+</sc-if>
+<a href="Main.dc.html" style="margin-top: auto; height: 60px; border-radius: 22px; background: #1A1613; color: #F7F1E3; display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: 20px; box-shadow: 0 5px 0 #FF6B2C">Reportar en {{cur.name}}</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { sel: 3, zoom: 1.5, following: true };
+  }
+  renderVals() {
+    const S = {
+      fluido: { label: 'Fluido', color: '#2BC46B', soft: '#D6F5E1' },
+      lento: { label: 'Lento', color: '#FFC53D', soft: '#FFF0C7' },
+      detenido: { label: 'Detenido', color: '#FF6B2C', soft: '#FFE0D1' },
+      sin_datos: { label: 'Sin datos', color: '#CFC8BA', soft: '#EDE7DA' }
+    };
+    const base = [
+      { id: 1, status: 'fluido', x: 246, y: 346, dot: 30, report: null },
+      { id: 2, status: 'fluido', x: 182, y: 267, dot: 28, report: null },
+      { id: 3, status: 'detenido', x: 170, y: 204, dot: 26, report: 'Accidente · confirmado', meta: 'Hace 4 min · 3 personas lo reportaron' },
+      { id: 4, status: 'lento', x: 193, y: 146, dot: 24, report: 'Obra · reportado', meta: 'Hace 12 min · 2 personas lo reportaron' },
+      { id: 5, status: 'sin_datos', x: 177, y: 103, dot: 22, report: null }
+    ];
+    const sel = this.state.sel;
+    const segs = base.map((b) => {
+      const on = b.id === sel;
+      return {
+        num: b.id, name: 'Tramo ' + b.id, short: 'T' + b.id,
+        left: (b.x / 358 * 100).toFixed(1) + '%', top: (b.y / 400 * 100).toFixed(1) + '%',
+        dot: b.dot + 'px', pinBg: on ? '#C8F23C' : '#1A1613', pinFg: on ? '#1A1613' : '#F7F1E3',
+        pressed: on ? 'true' : 'false', chipBg: on ? '#1A1613' : '#FFFFFF', chipFg: on ? '#C8F23C' : '#1A1613',
+        pick: () => this.setState({ sel: b.id, zoom: Math.max(this.state.zoom, 1.5) })
+      };
+    });
+    const c = base[sel - 1];
+    const m = S[c.status];
+    const g = [1, 2, 3, 4, 5].map((n) => (n === sel ? '0.9' : '0'));
+    return {
+      segs,
+      g1: g[0], g2: g[1], g3: g[2], g4: g[3], g5: g[4],
+      zoom: this.state.zoom,
+      origin: (c.x / 358 * 100).toFixed(1) + '% ' + (c.y / 400 * 100).toFixed(1) + '%',
+      cur: { where: sel === 3 ? 'Estás aquí · [Punto de referencia]' : 'No estás aquí · [Punto de referencia]', name: 'Tramo ' + sel, status: c.status, label: m.label, color: m.color, soft: m.soft, hasReport: !!c.report, noReport: !c.report, report: c.report, meta: c.meta },
+      zoomIn: () => this.setState({ zoom: Math.min(this.state.zoom + 0.4, 2.6) }),
+      zoomOut: () => this.setState({ zoom: Math.max(this.state.zoom - 0.4, 1) }),
+      reset: () => this.setState({ zoom: 1, following: false }),
+      follow: () => this.setState({ following: !this.state.following, sel: 3, zoom: this.state.following ? this.state.zoom : 1.8 }),
+      followPressed: this.state.following ? 'true' : 'false',
+      followBg: this.state.following ? '#3D8BFF' : '#F7F1E3',
+      followFg: this.state.following ? '#FFFFFF' : '#1A1613'
+    };
+  }
+}
+</script>
+
+
+</body></html>

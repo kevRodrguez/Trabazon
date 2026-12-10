@@ -1,0 +1,208 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways CA-1/CA-1W Carretera Panamericana westbound, highway=construction 'Ampliacion Carretera Los Chorros' and nodes/ways Parque Recreativo Los Chorros, Colon, Lourdes); queried 2026-12-10. Gap of ~1 km between 2a Calle Poniente (Santa Tecla) and start of the ampliacion is interpolated. Simplified with Douglas-Peucker; ODbL.",
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Santa Tecla - Las Delicias",
+   "landmark": "Salida de Santa Tecla por la 2a Calle Poniente hacia Los Chorros",
+   "coords": [
+    [
+     -89.29598,
+     13.67348
+    ],
+    [
+     -89.29997,
+     13.67363
+    ],
+    [
+     -89.30059,
+     13.67368
+    ],
+    [
+     -89.30084,
+     13.67373
+    ],
+    [
+     -89.30106,
+     13.67384
+    ],
+    [
+     -89.30268,
+     13.67492
+    ],
+    [
+     -89.3042,
+     13.6757
+    ],
+    [
+     -89.31574,
+     13.67899
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Subida a Los Chorros",
+   "landmark": "Inicio de la ampliacion, antes del turicentro",
+   "coords": [
+    [
+     -89.31574,
+     13.67899
+    ],
+    [
+     -89.31682,
+     13.67962
+    ],
+    [
+     -89.31796,
+     13.68204
+    ],
+    [
+     -89.31899,
+     13.68534
+    ],
+    [
+     -89.31886,
+     13.6879
+    ],
+    [
+     -89.3195,
+     13.68945
+    ],
+    [
+     -89.31982,
+     13.69335
+    ],
+    [
+     -89.32129,
+     13.6952
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Turicentro Los Chorros",
+   "landmark": "Paso frente al Parque Recreativo Los Chorros",
+   "coords": [
+    [
+     -89.32129,
+     13.6952
+    ],
+    [
+     -89.32341,
+     13.69734
+    ],
+    [
+     -89.32405,
+     13.69787
+    ],
+    [
+     -89.3244,
+     13.69828
+    ],
+    [
+     -89.3248,
+     13.69858
+    ],
+    [
+     -89.32664,
+     13.69909
+    ],
+    [
+     -89.32977,
+     13.69974
+    ],
+    [
+     -89.33315,
+     13.70074
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Viaducto Fco. Morazan - Colon",
+   "landmark": "Zona del nuevo Viaducto Francisco Morazan, hasta Ciudad Colon",
+   "coords": [
+    [
+     -89.33315,
+     13.70074
+    ],
+    [
+     -89.33365,
+     13.70081
+    ],
+    [
+     -89.3348,
+     13.70053
+    ],
+    [
+     -89.33524,
+     13.70059
+    ],
+    [
+     -89.33793,
+     13.70296
+    ],
+    [
+     -89.33836,
+     13.70315
+    ],
+    [
+     -89.33989,
+     13.70339
+    ],
+    [
+     -89.34155,
+     13.70474
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Ciudad Colon - Lourdes",
+   "landmark": "Desde Ciudad Colon (estadio y parque) hacia Lourdes",
+   "coords": [
+    [
+     -89.34155,
+     13.70474
+    ],
+    [
+     -89.34246,
+     13.70548
+    ],
+    [
+     -89.3466,
+     13.70773
+    ],
+    [
+     -89.35047,
+     13.71202
+    ],
+    [
+     -89.35299,
+     13.71391
+    ],
+    [
+     -89.35405,
+     13.71492
+    ],
+    [
+     -89.35487,
+     13.71608
+    ],
+    [
+     -89.3553,
+     13.71706
+    ],
+    [
+     -89.35595,
+     13.72028
+    ],
+    [
+     -89.35675,
+     13.72295
+    ]
+   ]
+  }
+ ]
+}
