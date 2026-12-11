@@ -76,5 +76,29 @@
   "connecting": "Conectando…",
   "live": "En vivo",
   "empty": "Sin tramos todavía"
+ },
+ "about": {
+  "kicker": "Para quien no es de El Salvador",
+  "title": "¿Qué es Los Chorros?",
+  "p1": "Es el tramo de la carretera CA-1 que baja de Santa Tecla hacia Colón y el occidente del país, por un cañón de curvas y laderas. Es la salida principal de San Salvador hacia la costa y las ciudades del oeste, y por eso miles de personas lo usan cada día.",
+  "p2": "Hoy está en ampliación y, con las lluvias, sufre deslaves que lo cierran sin aviso. A un atasco aquí le decimos «trabazón»: de ahí el nombre de la app.",
+  "nowTitle": "Estado de Los Chorros ahora",
+  "nowHeadline": "Peor tramo: {status}",
+  "nowCount": "{n} tramos con reportes vigentes de {total}",
+  "nowNone": "Aún sin reportes vigentes: nadie ha avisado todavía.",
+  "cta": "Ver el detalle en vivo"
+ },
+ "preview": {
+  "title": "Así se ve",
+  "subtitle": "Dos toques para avisar, un vistazo para decidir.",
+  "c1": "El tablero",
+  "c1b": "Cada tramo con su color, su personaje y su estado.",
+  "c2": "Avisar",
+  "c2b": "Elige qué pasa y listo. Sin cuenta, y nunca manejando.",
+  "boardTitle": "Los Chorros",
+  "reportAsk": "¿Qué pasa en este tramo?",
+  "reportSend": "Enviar aviso",
+  "reportSegment": "Tramo 3",
+  "c1alt": "Captura del tablero de Los Chorros: mapa con el tramo en verde y el estado Fluido"
  }
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cities, Faces, Footer, Header, Hero, How, RankStories } from "@/components/landing/Sections";
+import { About, Previews } from "@/components/landing/Explainer";
 import { getCityCorridors } from "@/components/landing/data";
 import { getCorridor } from "@/lib/corridor-data";
 import { getT } from "@/lib/i18n/server";
@@ -24,7 +25,9 @@ export default async function Home() {
     <div className="overflow-x-hidden">
       <Header />
       <Hero segments={segments} hasChorros={!!chorros} />
+      {chorros && <About segments={segments} />}
       <How />
+      {chorros && <Previews segments={segments} />}
       <Faces />
       <RankStories />
       <Cities cities={cities} />

@@ -76,5 +76,29 @@
   "connecting": "Connecting…",
   "live": "Live",
   "empty": "No segments yet"
+ },
+ "about": {
+  "kicker": "If you're not from El Salvador",
+  "title": "What is Los Chorros?",
+  "p1": "It's the stretch of the CA-1 highway that drops from Santa Tecla toward Colón and western El Salvador through a canyon of curves and hillsides. It's San Salvador's main way out to the coast and the western cities, so thousands of people drive it every day.",
+  "p2": "It's currently being widened and, in the rainy season, landslides can close it without warning. We call a traffic jam a “trabazón” here: that's where the app's name comes from.",
+  "nowTitle": "Los Chorros status right now",
+  "nowHeadline": "Worst segment: {status}",
+  "nowCount": "{n} of {total} segments have active reports",
+  "nowNone": "No active reports yet: nobody has chimed in.",
+  "cta": "See the live detail"
+ },
+ "preview": {
+  "title": "What it looks like",
+  "subtitle": "Two taps to report, one glance to decide.",
+  "c1": "The board",
+  "c1b": "Every segment with its color, character and status.",
+  "c2": "Report",
+  "c2b": "Pick what's happening and done. No account, never while driving.",
+  "boardTitle": "Los Chorros",
+  "reportAsk": "What's happening on this segment?",
+  "reportSend": "Send report",
+  "reportSegment": "Segment 3",
+  "c1alt": "Screenshot of the Los Chorros board: map with the segment in green and the Flowing status"
  }
 }
