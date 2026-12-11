@@ -5,6 +5,8 @@ import { LanguageToggle } from "@/components/LanguageToggle";
 import { getT } from "@/lib/i18n/server";
 import { STATUSES, type SegmentStatus } from "@/lib/status";
 import type { CityCorridor } from "./data";
+import { CitySelect } from "./CitySelect";
+import { SupabaseLogo } from "./SupabaseLogo";
 import { SegmentStrip, type StripSegment } from "./SegmentStrip";
 
 const H2 = "display text-[clamp(34px,5vw,56px)]";
@@ -155,12 +157,16 @@ export async function Cities({ cities }: { cities: CityCorridor[] }) {
   const { t } = await getT();
   const active = new Set(cities.map((c) => c.city));
   const soon = t("landing.cities.soonList").split("|").filter((c) => !active.has(c));
+  const keys = t("landing.cities.allCities").split("|");
+  const labels = t("landing.cities.allLabels").split("|");
+  const options = keys.map((k, i) => ({ label: labels[i] ?? k, slug: cities.find((c) => c.city === k)?.slug ?? null }));
   return (
     <section id="ciudades" className={`${WRAP} flex flex-col gap-7 py-16`}>
       <div className="flex flex-col gap-2.5">
         <h2 className={H2}>{t("landing.cities.title")}</h2>
-        <p className="text-[17px] text-[#3A332C]">{t("landing.cities.subtitle")}</p>
+        <p className="flex items-center gap-2 text-[17px] text-[#3A332C]"><SupabaseLogo size={22} className="shrink-0" />{t("landing.cities.subtitle")}</p>
       </div>
+      <CitySelect options={options} />
       <div className="flex flex-col gap-3">
         {cities.map((c) => (
           <Link key={c.slug} href={`/c/${c.slug}`} className={`${CARD} press flex flex-wrap items-center gap-4 rounded-[28px] px-[22px] py-[18px] ${c.isSample ? "bg-white" : "bg-lime"}`}>
@@ -203,7 +209,7 @@ export async function Footer() {
       <div className={`${WRAP} flex flex-wrap items-center justify-between gap-5 py-10`}>
         <div className="flex flex-col gap-1.5">
           <span className="display text-[26px]">{t("common.appName")}</span>
-          <span className="text-sm text-sin-datos">{t("landing.footer.madeIn")}</span>
+          <span className="flex items-center gap-2 text-sm text-sin-datos"><SupabaseLogo size={18} className="shrink-0" />{t("landing.footer.madeIn")}</span>
         </div>
         <div className="rounded-[18px] border-[2.5px] border-cream bg-lento px-[18px] py-3 text-[15px] font-extrabold text-ink">{t("common.neverWhileDriving")}</div>
       </div>

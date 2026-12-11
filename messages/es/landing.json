@@ -53,7 +53,12 @@
   "view": "Ver en vivo",
   "soon": "{city} · pronto",
   "soonList": "Manta|Rosario|Nueva York|Toronto|San Francisco|Londres|Seúl|Singapur|Peshawar|Nuakchot",
-  "seeAll": "Ver todas las ciudades"
+  "seeAll": "Ver todas las ciudades",
+  "selectLabel": "Elige entre las 14 ciudades del Builder Day",
+  "selectPlaceholder": "Selecciona una ciudad…",
+  "soonShort": "pronto",
+  "allCities": "San Salvador|Ciudad de México|Austin|Santiago|Manta|Rosario|Nueva York|Toronto|San Francisco|Londres|Seúl|Singapur|Peshawar|Nuakchot",
+  "allLabels": "San Salvador|Ciudad de México|Austin|Santiago|Manta|Rosario|Nueva York|Toronto|San Francisco|Londres|Seúl|Singapur|Peshawar|Nuakchot"
  },
  "footer": {
   "never": "Nunca reportes manejando.",
