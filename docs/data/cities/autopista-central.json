@@ -1,0 +1,202 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways name='Autopista Central' ref=5 highway=motorway, sentido sur; rutas unidas con Dijkstra dirigido sobre la calzada principal, de Vespucio Norte a Lo Espejo); consultado 2026-12-10. Simplificado con Douglas-Peucker. Nombres de tramos según referencias populares aproximadas. ODbL.",
+ "corridor": "autopista-central",
+ "km": 13.4,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Vespucio Norte – Independencia",
+   "landmark": "Enlace con Américo Vespucio Norte",
+   "coords": [
+    [
+     -70.6865,
+     -33.39553
+    ],
+    [
+     -70.68143,
+     -33.40394
+    ],
+    [
+     -70.68077,
+     -33.40509
+    ],
+    [
+     -70.68053,
+     -33.40565
+    ],
+    [
+     -70.68035,
+     -33.40639
+    ],
+    [
+     -70.67897,
+     -33.4165
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Independencia – Río Mapocho",
+   "landmark": "Cruce del Río Mapocho y Costanera Norte",
+   "coords": [
+    [
+     -70.67897,
+     -33.4165
+    ],
+    [
+     -70.67862,
+     -33.41818
+    ],
+    [
+     -70.67783,
+     -33.41951
+    ],
+    [
+     -70.67698,
+     -33.42032
+    ],
+    [
+     -70.67532,
+     -33.42134
+    ],
+    [
+     -70.67453,
+     -33.42197
+    ],
+    [
+     -70.67173,
+     -33.42531
+    ],
+    [
+     -70.67069,
+     -33.42587
+    ],
+    [
+     -70.66352,
+     -33.42847
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Santiago Centro",
+   "landmark": "Paso por el centro hacia la Alameda",
+   "coords": [
+    [
+     -70.66352,
+     -33.42847
+    ],
+    [
+     -70.6628,
+     -33.42894
+    ],
+    [
+     -70.66211,
+     -33.42974
+    ],
+    [
+     -70.66079,
+     -33.43256
+    ],
+    [
+     -70.65987,
+     -33.43979
+    ],
+    [
+     -70.65997,
+     -33.44066
+    ],
+    [
+     -70.66076,
+     -33.44396
+    ],
+    [
+     -70.66081,
+     -33.44501
+    ],
+    [
+     -70.66045,
+     -33.4473
+    ],
+    [
+     -70.65842,
+     -33.45414
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Estación Central – Gral. Velásquez",
+   "landmark": "Cruce con la Alameda, inicio de Gral. Velásquez",
+   "coords": [
+    [
+     -70.65842,
+     -33.45414
+    ],
+    [
+     -70.65698,
+     -33.45673
+    ],
+    [
+     -70.65686,
+     -33.45792
+    ],
+    [
+     -70.65706,
+     -33.46012
+    ],
+    [
+     -70.65647,
+     -33.4709
+    ],
+    [
+     -70.65617,
+     -33.47179
+    ],
+    [
+     -70.6547,
+     -33.47411
+    ],
+    [
+     -70.65456,
+     -33.47499
+    ],
+    [
+     -70.6547,
+     -33.47575
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Gral. Velásquez – Lo Espejo",
+   "landmark": "Av. General Velásquez hacia Lo Espejo",
+   "coords": [
+    [
+     -70.6547,
+     -33.47575
+    ],
+    [
+     -70.65548,
+     -33.47745
+    ],
+    [
+     -70.65594,
+     -33.47871
+    ],
+    [
+     -70.65702,
+     -33.48067
+    ],
+    [
+     -70.66055,
+     -33.48828
+    ],
+    [
+     -70.66803,
+     -33.50417
+    ]
+   ]
+  }
+ ]
+}
