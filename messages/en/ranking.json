@@ -61,7 +61,7 @@
   "story": {
     "rank": "#{rank}",
     "week": "this week",
-    "cta": "Report Los Chorros on trabazon",
+    "cta": "Report {corridor} on Trabazón",
     "points": "{n} Chorritos"
   }
 }
