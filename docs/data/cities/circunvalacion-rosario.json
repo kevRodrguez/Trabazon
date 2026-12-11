@@ -1,0 +1,190 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways 'Avenida de Circunvalación 25 de Mayo' RNA008 highway=motorway, calzada sentido norte→sur, unidas con Dijkstra dirigido); consultado 2026-12-10. Simplificado con Douglas-Peucker. Nombres de tramo aproximados (no hubo datos de cruces por saturación de Overpass). ODbL.",
+ "corridor": "circunvalacion-rosario",
+ "km": 11.7,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Autopista a Córdoba",
+   "landmark": "Empalme con la Ruta 9 hacia Córdoba",
+   "coords": [
+    [
+     -60.70052,
+     -32.87283
+    ],
+    [
+     -60.70225,
+     -32.87368
+    ],
+    [
+     -60.70374,
+     -32.87461
+    ],
+    [
+     -60.70475,
+     -32.87535
+    ],
+    [
+     -60.70586,
+     -32.87636
+    ],
+    [
+     -60.70701,
+     -32.87768
+    ],
+    [
+     -60.7094,
+     -32.88111
+    ],
+    [
+     -60.7115,
+     -32.88356
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Fisherton – Circunvalación",
+   "landmark": "Costado noroeste, barrio Fisherton",
+   "coords": [
+    [
+     -60.7115,
+     -32.88356
+    ],
+    [
+     -60.72229,
+     -32.89636
+    ],
+    [
+     -60.72295,
+     -32.89727
+    ],
+    [
+     -60.72354,
+     -32.89821
+    ],
+    [
+     -60.72418,
+     -32.8995
+    ],
+    [
+     -60.72444,
+     -32.90017
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Circunvalación Oeste",
+   "landmark": "Lado oeste de la Av. de Circunvalación 25 de Mayo",
+   "coords": [
+    [
+     -60.72444,
+     -32.90017
+    ],
+    [
+     -60.72476,
+     -32.90132
+    ],
+    [
+     -60.72495,
+     -32.9023
+    ],
+    [
+     -60.72501,
+     -32.90383
+    ],
+    [
+     -60.7249,
+     -32.90487
+    ],
+    [
+     -60.72429,
+     -32.90854
+    ],
+    [
+     -60.72415,
+     -32.91337
+    ],
+    [
+     -60.724,
+     -32.9165
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Circunvalación Sur-Oeste",
+   "landmark": "Curva hacia el sur de la ciudad",
+   "coords": [
+    [
+     -60.724,
+     -32.9165
+    ],
+    [
+     -60.72377,
+     -32.92329
+    ],
+    [
+     -60.72354,
+     -32.92807
+    ],
+    [
+     -60.7232,
+     -32.93145
+    ],
+    [
+     -60.72284,
+     -32.93597
+    ],
+    [
+     -60.72251,
+     -32.94356
+    ],
+    [
+     -60.72228,
+     -32.94644
+    ],
+    [
+     -60.72204,
+     -32.95177
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Rumbo a Villa G. Gálvez",
+   "landmark": "Tramo final hacia el sur, Ruta A008",
+   "coords": [
+    [
+     -60.72204,
+     -32.95177
+    ],
+    [
+     -60.72168,
+     -32.95659
+    ],
+    [
+     -60.72119,
+     -32.95924
+    ],
+    [
+     -60.72057,
+     -32.96211
+    ],
+    [
+     -60.71919,
+     -32.96624
+    ],
+    [
+     -60.71874,
+     -32.96734
+    ],
+    [
+     -60.71725,
+     -32.97043
+    ]
+   ]
+  }
+ ]
+}

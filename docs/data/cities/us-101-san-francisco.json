@@ -1,0 +1,223 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway/trunk ref US 101 (Central Freeway, James Lick Freeway, Bayshore Freeway), southbound); queried 2026-12-10 (mirror maps.mail.ru; overpass-api.de was down). Ways joined with a directed shortest path on the one-way carriageway, cut at named crossings and simplified with Douglas-Peucker; ODbL.",
+ "slug": "us-101-san-francisco",
+ "corridor": "US-101",
+ "length_km": 9.5,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "13th St - Potrero Hill",
+   "landmark": "13th St, Division St y Potrero Ave",
+   "coords": [
+    [
+     -122.41641,
+     37.76958
+    ],
+    [
+     -122.41077,
+     37.76932
+    ],
+    [
+     -122.40716,
+     37.76866
+    ],
+    [
+     -122.40644,
+     37.76838
+    ],
+    [
+     -122.40581,
+     37.76794
+    ],
+    [
+     -122.4053,
+     37.76666
+    ],
+    [
+     -122.40512,
+     37.76411
+    ],
+    [
+     -122.40541,
+     37.76297
+    ],
+    [
+     -122.40639,
+     37.76115
+    ],
+    [
+     -122.4064,
+     37.75985
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Potrero Hill - Alemany Blvd",
+   "landmark": "James Lick Freeway por Bernal Heights",
+   "coords": [
+    [
+     -122.4064,
+     37.75985
+    ],
+    [
+     -122.40585,
+     37.75886
+    ],
+    [
+     -122.404,
+     37.75735
+    ],
+    [
+     -122.40347,
+     37.75654
+    ],
+    [
+     -122.40305,
+     37.75217
+    ],
+    [
+     -122.4052,
+     37.74501
+    ],
+    [
+     -122.40729,
+     37.74208
+    ],
+    [
+     -122.40783,
+     37.74097
+    ],
+    [
+     -122.40814,
+     37.73947
+    ],
+    [
+     -122.40807,
+     37.73805
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Alemany Blvd - Paul Ave",
+   "landmark": "Alemany Blvd, Silver Ave y Bayview",
+   "coords": [
+    [
+     -122.40807,
+     37.73805
+    ],
+    [
+     -122.40799,
+     37.73765
+    ],
+    [
+     -122.40784,
+     37.73713
+    ],
+    [
+     -122.40746,
+     37.73626
+    ],
+    [
+     -122.40567,
+     37.73319
+    ],
+    [
+     -122.40502,
+     37.73214
+    ],
+    [
+     -122.40399,
+     37.73011
+    ],
+    [
+     -122.40248,
+     37.7266
+    ],
+    [
+     -122.40138,
+     37.72375
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Paul Ave - Alana Way",
+   "landmark": "Bayshore Blvd y 3rd St",
+   "coords": [
+    [
+     -122.40138,
+     37.72375
+    ],
+    [
+     -122.40069,
+     37.72209
+    ],
+    [
+     -122.40011,
+     37.72045
+    ],
+    [
+     -122.39898,
+     37.71647
+    ],
+    [
+     -122.39869,
+     37.71585
+    ],
+    [
+     -122.39832,
+     37.71526
+    ],
+    [
+     -122.39679,
+     37.71336
+    ],
+    [
+     -122.3962,
+     37.71241
+    ],
+    [
+     -122.3958,
+     37.7114
+    ],
+    [
+     -122.39513,
+     37.70848
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Alana Way - Brisbane",
+   "landmark": "Bayshore Freeway hacia el límite del condado",
+   "coords": [
+    [
+     -122.39513,
+     37.70848
+    ],
+    [
+     -122.39447,
+     37.70534
+    ],
+    [
+     -122.39388,
+     37.7027
+    ],
+    [
+     -122.39328,
+     37.70005
+    ],
+    [
+     -122.39268,
+     37.69741
+    ],
+    [
+     -122.39208,
+     37.69476
+    ]
+   ]
+  }
+ ]
+}
