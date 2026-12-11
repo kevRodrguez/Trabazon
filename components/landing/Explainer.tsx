@@ -1,7 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Mascot } from "@/components/Mascot";
 import { getT } from "@/lib/i18n/server";
-import { STATUS_BG, STATUS_COLOR, STATUSES, TYPE_EMOJI, REPORT_TYPES, worstStatus, type SegmentStatus } from "@/lib/status";
+import { STATUS_BG, STATUSES, TYPE_EMOJI, REPORT_TYPES, worstStatus } from "@/lib/status";
 import type { StripSegment } from "./SegmentStrip";
 
 const CARD = "border-[2.5px] border-ink shadow-[0_5px_0_#1A1613]";
@@ -50,10 +51,10 @@ export async function About({ segments }: { segments: StripSegment[] }) {
   );
 }
 
-function Phone({ children, tilt }: { children: React.ReactNode; tilt: string }) {
+function Phone({ children, tilt, bare }: { children: React.ReactNode; tilt: string; bare?: boolean }) {
   return (
     <div className={`${tilt} w-[260px] shrink-0 rounded-[40px] border-[3px] border-ink bg-ink p-2.5 shadow-[0_8px_0_#000]`}>
-      <div className="flex min-h-[470px] flex-col gap-3 overflow-hidden rounded-[30px] bg-cream p-3.5">{children}</div>
+      <div className={bare ? "overflow-hidden rounded-[30px] bg-cream" : "flex min-h-[470px] flex-col gap-3 overflow-hidden rounded-[30px] bg-cream p-3.5"}>{children}</div>
     </div>
   );
 }
@@ -70,22 +71,8 @@ export async function Previews({ segments }: { segments: StripSegment[] }) {
       </div>
       <div className="grid gap-12 [grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))]">
         <figure className="flex flex-col items-center gap-4">
-          <Phone tilt="-rotate-2">
-            <div className="flex items-center justify-between">
-              <span className="display text-xl">{t("landing.preview.boardTitle")}</span>
-              <span className="flex items-center gap-1 text-[11px] font-extrabold"><span className="size-2 rounded-full bg-fluido" />{t("landing.hero.live")}</span>
-            </div>
-            <div className={`flex items-center gap-2 rounded-2xl border-[2.5px] border-ink p-2 ${STATUS_BG[worst]}`}>
-              <Mascot status={worst} size={44} title="" />
-              <span className="display text-lg">{t(`common.status.${worst}`)}</span>
-            </div>
-            {segments.slice(0, 5).map((s) => (
-              <div key={s.id} className="flex items-center gap-2 rounded-xl border-2 border-ink bg-white p-1.5">
-                <span className="size-3.5 shrink-0 rounded-full border-2 border-ink" style={{ background: STATUS_COLOR[s.status] }} />
-                <span className="flex-1 truncate text-xs font-bold">{s.name}</span>
-                <Mascot status={s.status} size={26} title="" />
-              </div>
-            ))}
+          <Phone tilt="-rotate-2" bare>
+            <Image src="/landing/tablero.webp" alt={t("landing.preview.c1alt")} width={680} height={1464} className="h-auto w-full" sizes="260px" />
           </Phone>
           <figcaption className="text-center">
             <p className="display text-2xl">{t("landing.preview.c1")}</p>

@@ -98,6 +98,7 @@
   "boardTitle": "Los Chorros",
   "reportAsk": "¿Qué pasa en este tramo?",
   "reportSend": "Enviar aviso",
-  "reportSegment": "Tramo 3"
+  "reportSegment": "Tramo 3",
+  "c1alt": "Captura del tablero de Los Chorros: mapa con el tramo en verde y el estado Fluido"
  }
 }
