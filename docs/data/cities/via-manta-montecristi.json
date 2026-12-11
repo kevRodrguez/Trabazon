@@ -1,0 +1,202 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways 'Avenida 4 de Noviembre', 'Vía Manta - Montecristi', 'Avenida Metropolitana' E30, sentido Manta→Montecristi; unidas con Dijkstra dirigido); consultado 2026-12-10. Simplificado con Douglas-Peucker. ODbL.",
+ "corridor": "via-manta-montecristi",
+ "km": 9.2,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Av. 4 de Noviembre",
+   "landmark": "Salida de Manta por la Av. 4 de Noviembre",
+   "coords": [
+    [
+     -80.71629,
+     -0.95561
+    ],
+    [
+     -80.71574,
+     -0.95631
+    ],
+    [
+     -80.71286,
+     -0.96042
+    ],
+    [
+     -80.71265,
+     -0.9606
+    ],
+    [
+     -80.71236,
+     -0.96076
+    ],
+    [
+     -80.71118,
+     -0.96103
+    ],
+    [
+     -80.71063,
+     -0.9613
+    ],
+    [
+     -80.71043,
+     -0.96149
+    ],
+    [
+     -80.70991,
+     -0.96212
+    ],
+    [
+     -80.70898,
+     -0.96332
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "4 de Noviembre – Av. 113",
+   "landmark": "Cruce con la Av. 113",
+   "coords": [
+    [
+     -80.70898,
+     -0.96332
+    ],
+    [
+     -80.70706,
+     -0.96575
+    ],
+    [
+     -80.70513,
+     -0.96818
+    ],
+    [
+     -80.70321,
+     -0.9706
+    ],
+    [
+     -80.70128,
+     -0.97303
+    ],
+    [
+     -80.69873,
+     -0.97631
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Inicio Vía a Montecristi",
+   "landmark": "Empalme con la Vía Interbarrial",
+   "coords": [
+    [
+     -80.69873,
+     -0.97631
+    ],
+    [
+     -80.69803,
+     -0.97795
+    ],
+    [
+     -80.69733,
+     -0.97959
+    ],
+    [
+     -80.69668,
+     -0.98125
+    ],
+    [
+     -80.69603,
+     -0.9829
+    ],
+    [
+     -80.69472,
+     -0.98622
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Vía Manta – Montecristi",
+   "landmark": "Hasta el Redondel de la Tejedora Manabita",
+   "coords": [
+    [
+     -80.69472,
+     -0.98622
+    ],
+    [
+     -80.69336,
+     -0.98949
+    ],
+    [
+     -80.69116,
+     -0.99377
+    ],
+    [
+     -80.69078,
+     -0.99469
+    ],
+    [
+     -80.68884,
+     -1.00021
+    ],
+    [
+     -80.687,
+     -1.00636
+    ],
+    [
+     -80.68667,
+     -1.00772
+    ],
+    [
+     -80.68667,
+     -1.00831
+    ],
+    [
+     -80.68642,
+     -1.0085
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Av. Metropolitana",
+   "landmark": "Av. Metropolitana (E30) rumbo a Montecristi",
+   "coords": [
+    [
+     -80.68642,
+     -1.0085
+    ],
+    [
+     -80.68618,
+     -1.00866
+    ],
+    [
+     -80.68577,
+     -1.00921
+    ],
+    [
+     -80.68351,
+     -1.01266
+    ],
+    [
+     -80.68068,
+     -1.01685
+    ],
+    [
+     -80.68028,
+     -1.0176
+    ],
+    [
+     -80.67899,
+     -1.0205
+    ],
+    [
+     -80.67833,
+     -1.02171
+    ],
+    [
+     -80.67574,
+     -1.0261
+    ]
+   ]
+  }
+ ]
+}
