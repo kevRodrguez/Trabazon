@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import type { EmailOtpType } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/server";
+import { publicOrigin } from "@/lib/public-origin";
 
 /** Destino del enlace mágico: canjea el código (PKCE) o el token_hash y redirige a `next`. */
 export async function GET(request: NextRequest) {
@@ -16,6 +17,6 @@ export async function GET(request: NextRequest) {
   if (code) ({ error } = await supabase.auth.exchangeCodeForSession(code));
   else if (tokenHash && type) ({ error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type }));
 
-  const target = new URL(error ? "/entrar" : next, url.origin);
+  const target = new URL(error ? "/entrar" : next, publicOrigin(request));
   return NextResponse.redirect(target);
 }
