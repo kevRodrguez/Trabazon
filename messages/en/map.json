@@ -1,1 +1,17 @@
-{}
+{
+  "title": "{name} in 3D",
+  "back": "Back",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "seeAll": "See all",
+  "follow": "Follow me",
+  "you": "Your location",
+  "youAreHere": "You are here",
+  "noWebGL": "Your browser can't show the 3D map. Here is the segment strip instead.",
+  "loadError": "We couldn't load the map. Try again.",
+  "reports": "{n} active reports",
+  "noReports": "Nobody has reported anything here in the last hour.",
+  "reportHere": "Report on this segment",
+  "pickSegment": "Tap a segment to see its status.",
+  "sample": "Sample data"
+}
