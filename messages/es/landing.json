@@ -1,1 +1,80 @@
-{}
+{
+ "meta": {
+  "title": "Trabazón · La carretera en vivo",
+  "description": "La carretera en vivo, contada por quien la maneja. Estado por tramo en 3D, reportes en dos toques y Chorritos.",
+  "ogTitle": "Trabazón: la carretera en vivo",
+  "ogLocale": "es_SV"
+ },
+ "nav": {
+  "openApp": "Abrir la app"
+ },
+ "hero": {
+  "badge": "Nace en Los Chorros, El Salvador",
+  "title": "La carretera en vivo, contada por quien la maneja.",
+  "subtitle": "Mira el estado de cada tramo en 3D, avisa lo que pasa en dos toques y gana Chorritos cuando la comunidad confirma tu reporte.",
+  "ctaLive": "Ver Los Chorros en vivo",
+  "ctaCities": "Elegir ciudad",
+  "cardTitle": "Los Chorros, ahora",
+  "live": "EN VIVO",
+  "liveSample": "EN VIVO",
+  "demoTag": "EJEMPLO"
+ },
+ "how": {
+  "title": "Así funciona",
+  "s1": {
+   "title": "Mira",
+   "body": "La carretera en 3D, partida en tramos, con el color y el personaje de su estado. Te sigue mientras avanzas."
+  },
+  "s2": {
+   "title": "Avisa",
+   "body": "Accidente, tráfico, deslave, obra, cierre o despejado: dos toques y listo. Sin cuenta y nunca manejando."
+  },
+  "s3": {
+   "title": "Confirma y gana",
+   "body": "Cuando otros confirman lo mismo, el tramo cambia y, si tienes perfil, ganas Chorritos."
+  }
+ },
+ "faces": {
+  "title": "Cinco caras, cero mapas confusos"
+ },
+ "rank": {
+  "title": "Ayuda a tu tramo. Súbele al ranking.",
+  "body": "Cada tramo tiene su ranking semanal. Crea tu perfil, elige una de 20 mascotas y presume tu lugar en tu historia de Instagram.",
+  "p1": "Tu reporte se confirma con otros dos",
+  "p2": "Otro confirma tu «despejado»",
+  "p3": "Respondes «¿Sigue ahí?»",
+  "cta": "Crear mi perfil"
+ },
+ "cities": {
+  "title": "Una carretera hoy. Catorce ciudades mañana.",
+  "subtitle": "Empezamos con Los Chorros. Las ciudades del Supabase Builder Day vienen después.",
+  "active": "activo",
+  "sample": "datos de ejemplo",
+  "view": "Ver en vivo",
+  "soon": "{city} · pronto",
+  "soonList": "Manta|Rosario|Nueva York|Toronto|San Francisco|Londres|Seúl|Singapur|Peshawar|Nuakchot",
+  "seeAll": "Ver todas las ciudades"
+ },
+ "footer": {
+  "never": "Nunca reportes manejando.",
+  "madeIn": "trabazon.lat · Hecho en Supabase Builder Day San Salvador",
+  "createdBy": "Creado por kevrodrguez"
+ },
+ "cp": {
+  "title": "Ciudades",
+  "subtitle": "Corredores activos, agrupados por país y ciudad.",
+  "worst": "Peor tramo ahora",
+  "segments": "{n} tramos",
+  "empty": "Aún no hay corredores activos.",
+  "back": "Inicio",
+  "sample": "Datos de ejemplo"
+ },
+ "demo": {
+  "title": "Trabazón",
+  "subtitle": "Los Chorros en vivo",
+  "scan": "Escanea y mira la carretera",
+  "connecting": "Conectando…",
+  "live": "En vivo",
+  "empty": "Sin tramos todavía"
+ }
+}

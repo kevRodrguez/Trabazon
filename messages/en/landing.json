@@ -1,1 +1,80 @@
-{}
+{
+ "meta": {
+  "title": "Jammed · The road, live",
+  "description": "The road, live, told by the people driving it. Per-segment 3D status, two-tap reports and Chorritos.",
+  "ogTitle": "Jammed: the road, live",
+  "ogLocale": "en_US"
+ },
+ "nav": {
+  "openApp": "Open the app"
+ },
+ "hero": {
+  "badge": "Born in Los Chorros, El Salvador",
+  "title": "The road, live, told by the people driving it.",
+  "subtitle": "See every segment's status in 3D, report what's happening in two taps and earn Chorritos when the community confirms your report.",
+  "ctaLive": "See Los Chorros live",
+  "ctaCities": "Pick a city",
+  "cardTitle": "Los Chorros, now",
+  "live": "LIVE",
+  "liveSample": "LIVE",
+  "demoTag": "SAMPLE"
+ },
+ "how": {
+  "title": "How it works",
+  "s1": {
+   "title": "Look",
+   "body": "The road in 3D, split into segments, with the color and character of its status. It follows you as you go."
+  },
+  "s2": {
+   "title": "Report",
+   "body": "Crash, traffic, landslide, roadwork, closure or clear: two taps and done. No account needed, and never while driving."
+  },
+  "s3": {
+   "title": "Confirm and earn",
+   "body": "When others confirm the same thing, the segment changes and, if you have a profile, you earn Chorritos."
+  }
+ },
+ "faces": {
+  "title": "Five faces, zero confusing maps"
+ },
+ "rank": {
+  "title": "Help your segment. Climb the ranking.",
+  "body": "Every segment has a weekly ranking. Create your profile, pick one of 20 mascots and show off your spot in your Instagram story.",
+  "p1": "Two others confirm your report",
+  "p2": "Someone confirms your “clear”",
+  "p3": "You answer “Still there?”",
+  "cta": "Create my profile"
+ },
+ "cities": {
+  "title": "One road today. Fourteen cities tomorrow.",
+  "subtitle": "We start with Los Chorros. The Supabase Builder Day cities come next.",
+  "active": "active",
+  "sample": "sample data",
+  "view": "See live",
+  "soon": "{city} · soon",
+  "soonList": "Manta|Rosario|New York|Toronto|San Francisco|London|Seoul|Singapore|Peshawar|Nouakchott",
+  "seeAll": "See all cities"
+ },
+ "footer": {
+  "never": "Never report while driving.",
+  "madeIn": "trabazon.lat · Made at Supabase Builder Day San Salvador",
+  "createdBy": "Created by kevrodrguez"
+ },
+ "cp": {
+  "title": "Cities",
+  "subtitle": "Active corridors, grouped by country and city.",
+  "worst": "Worst segment now",
+  "segments": "{n} segments",
+  "empty": "No active corridors yet.",
+  "back": "Home",
+  "sample": "Sample data"
+ },
+ "demo": {
+  "title": "Jammed",
+  "subtitle": "Los Chorros live",
+  "scan": "Scan and see the road",
+  "connecting": "Connecting…",
+  "live": "Live",
+  "empty": "No segments yet"
+ }
+}

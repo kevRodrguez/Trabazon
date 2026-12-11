@@ -1,18 +1,34 @@
-import Link from "next/link";
-import { Mascot } from "@/components/Mascot";
+import type { Metadata } from "next";
+import { Cities, Faces, Footer, Header, Hero, How, RankStories } from "@/components/landing/Sections";
+import { getCityCorridors } from "@/components/landing/data";
+import { getCorridor } from "@/lib/corridor-data";
 import { getT } from "@/lib/i18n/server";
 
-// Provisional: la landing completa la construye la sesión "landing" (docs/PLAN.md › Nombre y landing page)
+export async function generateMetadata(): Promise<Metadata> {
+  const { t, locale } = await getT();
+  const title = t("landing.meta.ogTitle");
+  return {
+    title: { absolute: t("landing.meta.title") },
+    description: t("landing.meta.description"),
+    alternates: { canonical: "/" },
+    openGraph: { title, description: t("landing.meta.description"), url: "/", siteName: t("common.appName"), type: "website", locale: t("landing.meta.ogLocale") },
+    twitter: { card: "summary", title, description: t("landing.meta.description") },
+    other: { "content-language": locale },
+  };
+}
+
 export default async function Home() {
-  const { t } = await getT();
+  const [cities, chorros] = await Promise.all([getCityCorridors(), getCorridor("los-chorros")]);
+  const segments = (chorros?.segments ?? []).map((s) => ({ id: s.id, position: s.position, name: s.name, status: s.status }));
   return (
-    <main className="mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center gap-6 p-6 text-center">
-      <Mascot status="fluido" size={96} className="animate-bob" />
-      <h1 className="display text-6xl">{t("common.appName")}</h1>
-      <p className="text-lg">{t("common.tagline")}</p>
-      <Link href="/c/los-chorros" className="sticker press rounded-full bg-purple px-6 py-4 text-white">
-        Los Chorros →
-      </Link>
-    </main>
+    <div className="overflow-x-hidden">
+      <Header />
+      <Hero segments={segments} hasChorros={!!chorros} />
+      <How />
+      <Faces />
+      <RankStories />
+      <Cities cities={cities} />
+      <Footer />
+    </div>
   );
 }
