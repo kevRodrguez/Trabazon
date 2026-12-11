@@ -1,1 +1,17 @@
-{}
+{
+  "title": "{name} en 3D",
+  "back": "Volver",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar",
+  "seeAll": "Ver todo",
+  "follow": "Seguirme",
+  "you": "Tu ubicación",
+  "youAreHere": "Estás aquí",
+  "noWebGL": "Tu navegador no puede mostrar el mapa 3D. Aquí tienes la franja de tramos.",
+  "loadError": "No pudimos cargar el mapa. Intenta de nuevo.",
+  "reports": "{n} reportes vigentes",
+  "noReports": "Nadie ha reportado nada aquí en la última hora.",
+  "reportHere": "Reportar en este tramo",
+  "pickSegment": "Toca un tramo para ver su estado.",
+  "sample": "Datos de ejemplo"
+}
