@@ -62,7 +62,6 @@ function Phone({ children, tilt, bare }: { children: React.ReactNode; tilt: stri
 /** Maquetas de la app: tablero y reporte en dos toques. Mismos componentes y estados que la app real. */
 export async function Previews({ segments }: { segments: StripSegment[] }) {
   const { t } = await getT();
-  const worst = worstStatus(segments.map((s) => s.status));
   return (
     <section className={`${WRAP} flex flex-col gap-8 py-16`}>
       <div className="flex flex-col gap-2">
