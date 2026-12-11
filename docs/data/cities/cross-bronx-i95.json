@@ -1,0 +1,227 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway ref I 95, eastbound, George Washington Bridge to Hutchinson River Parkway); queried 2026-12-10 (mirror maps.mail.ru; overpass-api.de was down). Ways joined with a directed shortest path on the one-way carriageway, cut at named crossings and simplified with Douglas-Peucker; ODbL.",
+ "slug": "cross-bronx-i95",
+ "corridor": "Cross Bronx Expressway",
+ "length_km": 11.2,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "GW Bridge - Harlem River",
+   "landmark": "Puente George Washington y Alexander Hamilton Bridge",
+   "coords": [
+    [
+     -73.95002,
+     40.85106
+    ],
+    [
+     -73.94359,
+     40.84984
+    ],
+    [
+     -73.94288,
+     40.8496
+    ],
+    [
+     -73.93729,
+     40.84844
+    ],
+    [
+     -73.93397,
+     40.84709
+    ],
+    [
+     -73.933,
+     40.8466
+    ],
+    [
+     -73.93133,
+     40.8459
+    ],
+    [
+     -73.92987,
+     40.84575
+    ],
+    [
+     -73.92545,
+     40.84475
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Harlem River - Webster Ave",
+   "landmark": "Jerome Ave y Grand Concourse",
+   "coords": [
+    [
+     -73.92545,
+     40.84475
+    ],
+    [
+     -73.92485,
+     40.84469
+    ],
+    [
+     -73.92412,
+     40.84467
+    ],
+    [
+     -73.91729,
+     40.84505
+    ],
+    [
+     -73.91529,
+     40.84511
+    ],
+    [
+     -73.913,
+     40.84512
+    ],
+    [
+     -73.91048,
+     40.84506
+    ],
+    [
+     -73.90665,
+     40.84487
+    ],
+    [
+     -73.90525,
+     40.84478
+    ],
+    [
+     -73.90292,
+     40.84456
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Webster Ave - Bronx River",
+   "landmark": "Crotona Ave, Boston Rd y West Farms Rd",
+   "coords": [
+    [
+     -73.90292,
+     40.84456
+    ],
+    [
+     -73.89298,
+     40.84342
+    ],
+    [
+     -73.89136,
+     40.84308
+    ],
+    [
+     -73.88984,
+     40.84247
+    ],
+    [
+     -73.88274,
+     40.83849
+    ],
+    [
+     -73.88106,
+     40.83762
+    ],
+    [
+     -73.87925,
+     40.83696
+    ],
+    [
+     -73.87715,
+     40.83653
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Bronx River - Bruckner",
+   "landmark": "Bronx River Ave y Westchester Ave",
+   "coords": [
+    [
+     -73.87715,
+     40.83653
+    ],
+    [
+     -73.87632,
+     40.83646
+    ],
+    [
+     -73.8727,
+     40.83625
+    ],
+    [
+     -73.87184,
+     40.83618
+    ],
+    [
+     -73.87028,
+     40.83595
+    ],
+    [
+     -73.86875,
+     40.83562
+    ],
+    [
+     -73.84887,
+     40.82971
+    ],
+    [
+     -73.84786,
+     40.82932
+    ],
+    [
+     -73.84594,
+     40.8284
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Bruckner - Hutchinson Pkwy",
+   "landmark": "Bruckner Interchange y Hutchinson River Pkwy",
+   "coords": [
+    [
+     -73.84594,
+     40.8284
+    ],
+    [
+     -73.84461,
+     40.82802
+    ],
+    [
+     -73.84313,
+     40.82801
+    ],
+    [
+     -73.83717,
+     40.8288
+    ],
+    [
+     -73.83546,
+     40.82919
+    ],
+    [
+     -73.83399,
+     40.82969
+    ],
+    [
+     -73.83302,
+     40.83016
+    ],
+    [
+     -73.82864,
+     40.83286
+    ],
+    [
+     -73.82609,
+     40.83413
+    ],
+    [
+     -73.82545,
+     40.83456
+    ]
+   ]
+  }
+ ]
+}

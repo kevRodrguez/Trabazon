@@ -1,0 +1,219 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway ref 401 (collectors and express), eastbound, Keele St to Hwy 404/DVP); queried 2026-12-10 (mirror maps.mail.ru; overpass-api.de was down). Ways joined with a directed shortest path on the one-way carriageway, cut at named crossings and simplified with Douglas-Peucker; ODbL.",
+ "slug": "highway-401-toronto",
+ "corridor": "Highway 401",
+ "length_km": 12.4,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Keele St - Dufferin St",
+   "landmark": "Keele St y Dufferin St",
+   "coords": [
+    [
+     -79.47975,
+     43.72272
+    ],
+    [
+     -79.47482,
+     43.72393
+    ],
+    [
+     -79.46989,
+     43.72514
+    ],
+    [
+     -79.46325,
+     43.72654
+    ],
+    [
+     -79.45962,
+     43.72732
+    ],
+    [
+     -79.456,
+     43.7281
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Dufferin St - Bathurst St",
+   "landmark": "Allen Rd y Wilson Ave",
+   "coords": [
+    [
+     -79.456,
+     43.7281
+    ],
+    [
+     -79.44834,
+     43.72972
+    ],
+    [
+     -79.44699,
+     43.72994
+    ],
+    [
+     -79.44388,
+     43.73035
+    ],
+    [
+     -79.44283,
+     43.7306
+    ],
+    [
+     -79.4417,
+     43.731
+    ],
+    [
+     -79.44114,
+     43.73128
+    ],
+    [
+     -79.4375,
+     43.73351
+    ],
+    [
+     -79.42625,
+     43.74012
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Bathurst St - Yonge St",
+   "landmark": "Avenue Rd y Yonge St",
+   "coords": [
+    [
+     -79.42625,
+     43.74012
+    ],
+    [
+     -79.41791,
+     43.74546
+    ],
+    [
+     -79.41699,
+     43.74632
+    ],
+    [
+     -79.41617,
+     43.74721
+    ],
+    [
+     -79.416,
+     43.74735
+    ],
+    [
+     -79.41503,
+     43.74848
+    ],
+    [
+     -79.41454,
+     43.74895
+    ],
+    [
+     -79.41377,
+     43.74954
+    ],
+    [
+     -79.40881,
+     43.75283
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Yonge St - Bayview Ave",
+   "landmark": "Yonge St y Bayview Ave",
+   "coords": [
+    [
+     -79.40881,
+     43.75283
+    ],
+    [
+     -79.39889,
+     43.75909
+    ],
+    [
+     -79.39807,
+     43.75956
+    ],
+    [
+     -79.39698,
+     43.76012
+    ],
+    [
+     -79.39621,
+     43.76047
+    ],
+    [
+     -79.39522,
+     43.76087
+    ],
+    [
+     -79.39382,
+     43.76136
+    ],
+    [
+     -79.39304,
+     43.7616
+    ],
+    [
+     -79.39183,
+     43.76193
+    ],
+    [
+     -79.38719,
+     43.76294
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Bayview Ave - DVP / Hwy 404",
+   "landmark": "Leslie St y Don Valley Parkway",
+   "coords": [
+    [
+     -79.38719,
+     43.76294
+    ],
+    [
+     -79.38108,
+     43.76422
+    ],
+    [
+     -79.37985,
+     43.76442
+    ],
+    [
+     -79.37599,
+     43.76513
+    ],
+    [
+     -79.37397,
+     43.76542
+    ],
+    [
+     -79.3732,
+     43.7655
+    ],
+    [
+     -79.37045,
+     43.76569
+    ],
+    [
+     -79.36692,
+     43.76583
+    ],
+    [
+     -79.35733,
+     43.76629
+    ],
+    [
+     -79.34445,
+     43.76669
+    ]
+   ]
+  }
+ ]
+}

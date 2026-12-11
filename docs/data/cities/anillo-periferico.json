@@ -1,0 +1,239 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway/trunk named Anillo Periférico and Boulevard Manuel Ávila Camacho, southbound, Toreo de Cuatro Caminos to Av. de los Leones); queried 2026-12-10 (mirror maps.mail.ru; overpass-api.de was down). Ways joined with a directed shortest path on the one-way carriageway, cut at named crossings and simplified with Douglas-Peucker; ODbL.",
+ "slug": "anillo-periferico",
+ "corridor": "Anillo Periférico",
+ "length_km": 12.1,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Toreo - Las Palmas",
+   "landmark": "Toreo de Cuatro Caminos, Av. Legaria y Ejército Nacional",
+   "coords": [
+    [
+     -99.21919,
+     19.44465
+    ],
+    [
+     -99.21754,
+     19.44381
+    ],
+    [
+     -99.21602,
+     19.44212
+    ],
+    [
+     -99.21449,
+     19.43932
+    ],
+    [
+     -99.21288,
+     19.43605
+    ],
+    [
+     -99.21214,
+     19.43517
+    ],
+    [
+     -99.21,
+     19.43334
+    ],
+    [
+     -99.20908,
+     19.43166
+    ],
+    [
+     -99.20857,
+     19.43135
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Las Palmas - Constituyentes",
+   "landmark": "Paseo de las Palmas, Reforma y Lomas",
+   "coords": [
+    [
+     -99.20857,
+     19.43135
+    ],
+    [
+     -99.20732,
+     19.43108
+    ],
+    [
+     -99.20279,
+     19.42751
+    ],
+    [
+     -99.19912,
+     19.42299
+    ],
+    [
+     -99.19701,
+     19.42224
+    ],
+    [
+     -99.19617,
+     19.42152
+    ],
+    [
+     -99.1955,
+     19.4203
+    ],
+    [
+     -99.19536,
+     19.41806
+    ],
+    [
+     -99.19357,
+     19.41465
+    ],
+    [
+     -99.1939,
+     19.41087
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "Observatorio - San Antonio",
+   "landmark": "Av. Observatorio, Viaducto y Av. San Antonio",
+   "coords": [
+    [
+     -99.1939,
+     19.41087
+    ],
+    [
+     -99.19418,
+     19.40893
+    ],
+    [
+     -99.19407,
+     19.40825
+    ],
+    [
+     -99.19243,
+     19.40661
+    ],
+    [
+     -99.19209,
+     19.40583
+    ],
+    [
+     -99.1924,
+     19.40137
+    ],
+    [
+     -99.19066,
+     19.39933
+    ],
+    [
+     -99.18844,
+     19.39374
+    ],
+    [
+     -99.19045,
+     19.38611
+    ],
+    [
+     -99.19092,
+     19.38508
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "Distribuidor San Antonio",
+   "landmark": "Distribuidor Vial San Antonio y Segundo Piso",
+   "coords": [
+    [
+     -99.19092,
+     19.38508
+    ],
+    [
+     -99.19173,
+     19.38316
+    ],
+    [
+     -99.19179,
+     19.38262
+    ],
+    [
+     -99.19171,
+     19.37749
+    ],
+    [
+     -99.19217,
+     19.37337
+    ],
+    [
+     -99.19165,
+     19.37166
+    ],
+    [
+     -99.19184,
+     19.36941
+    ],
+    [
+     -99.19163,
+     19.36859
+    ],
+    [
+     -99.1908,
+     19.36694
+    ],
+    [
+     -99.19086,
+     19.36578
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "Rumbo a Av. de los Leones",
+   "landmark": "Hacia San Ángel por Periférico Sur",
+   "coords": [
+    [
+     -99.19086,
+     19.36578
+    ],
+    [
+     -99.19132,
+     19.36218
+    ],
+    [
+     -99.1915,
+     19.36158
+    ],
+    [
+     -99.19194,
+     19.36084
+    ],
+    [
+     -99.19269,
+     19.36004
+    ],
+    [
+     -99.19537,
+     19.35782
+    ],
+    [
+     -99.19805,
+     19.35676
+    ],
+    [
+     -99.19878,
+     19.35631
+    ],
+    [
+     -99.20008,
+     19.35425
+    ],
+    [
+     -99.20056,
+     19.35279
+    ]
+   ]
+  }
+ ]
+}

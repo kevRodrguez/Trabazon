@@ -1,0 +1,219 @@
+{
+ "source": "OpenStreetMap via Overpass API (ways highway=motorway ref I 35 (Purple Heart Trail), southbound, Rundberg Ln to Holly St/River St); queried 2026-12-10 (mirror maps.mail.ru; overpass-api.de was down). Ways joined with a directed shortest path on the one-way carriageway, cut at named crossings and simplified with Douglas-Peucker; ODbL.",
+ "slug": "i-35-austin",
+ "corridor": "I-35",
+ "length_km": 12.5,
+ "tramos": [
+  {
+   "position": 1,
+   "name": "Rundberg Ln - Anderson Ln",
+   "landmark": "Rundberg Ln, al norte de Austin",
+   "coords": [
+    [
+     -97.68861,
+     30.35731
+    ],
+    [
+     -97.68907,
+     30.35654
+    ],
+    [
+     -97.68966,
+     30.35567
+    ],
+    [
+     -97.69134,
+     30.35296
+    ],
+    [
+     -97.69181,
+     30.35226
+    ],
+    [
+     -97.69547,
+     30.34645
+    ],
+    [
+     -97.69659,
+     30.34481
+    ],
+    [
+     -97.70022,
+     30.33922
+    ]
+   ]
+  },
+  {
+   "position": 2,
+   "name": "Anderson Ln - 53rd St",
+   "landmark": "Anderson Ln y Hwy 183",
+   "coords": [
+    [
+     -97.70022,
+     30.33922
+    ],
+    [
+     -97.70176,
+     30.33673
+    ],
+    [
+     -97.70382,
+     30.33355
+    ],
+    [
+     -97.70436,
+     30.33265
+    ],
+    [
+     -97.70499,
+     30.33141
+    ],
+    [
+     -97.70544,
+     30.3302
+    ],
+    [
+     -97.70574,
+     30.32923
+    ],
+    [
+     -97.70594,
+     30.32838
+    ],
+    [
+     -97.70651,
+     30.3253
+    ],
+    [
+     -97.70772,
+     30.31617
+    ]
+   ]
+  },
+  {
+   "position": 3,
+   "name": "53rd St - 38½ St",
+   "landmark": "53rd St, US-290 y Airport Blvd",
+   "coords": [
+    [
+     -97.70772,
+     30.31617
+    ],
+    [
+     -97.70788,
+     30.31532
+    ],
+    [
+     -97.70814,
+     30.31433
+    ],
+    [
+     -97.70866,
+     30.3129
+    ],
+    [
+     -97.70896,
+     30.3122
+    ],
+    [
+     -97.70968,
+     30.31077
+    ],
+    [
+     -97.71505,
+     30.30231
+    ],
+    [
+     -97.71942,
+     30.2952
+    ]
+   ]
+  },
+  {
+   "position": 4,
+   "name": "38½ St - MLK Jr. Blvd",
+   "landmark": "Cerca de la Universidad de Texas",
+   "coords": [
+    [
+     -97.71942,
+     30.2952
+    ],
+    [
+     -97.72364,
+     30.28865
+    ],
+    [
+     -97.72485,
+     30.28671
+    ],
+    [
+     -97.72612,
+     30.2848
+    ],
+    [
+     -97.72729,
+     30.28296
+    ],
+    [
+     -97.72874,
+     30.28078
+    ],
+    [
+     -97.72922,
+     30.28
+    ],
+    [
+     -97.72992,
+     30.27864
+    ]
+   ]
+  },
+  {
+   "position": 5,
+   "name": "MLK Jr. Blvd - Holly St",
+   "landmark": "Downtown Austin hasta Holly St",
+   "coords": [
+    [
+     -97.72992,
+     30.27864
+    ],
+    [
+     -97.73103,
+     30.27628
+    ],
+    [
+     -97.73195,
+     30.27328
+    ],
+    [
+     -97.7329,
+     30.27063
+    ],
+    [
+     -97.73522,
+     30.26435
+    ],
+    [
+     -97.73636,
+     30.26168
+    ],
+    [
+     -97.73706,
+     30.25968
+    ],
+    [
+     -97.73723,
+     30.25868
+    ],
+    [
+     -97.73727,
+     30.25755
+    ],
+    [
+     -97.73672,
+     30.25414
+    ]
+   ]
+  }
+ ]
+}
