@@ -57,6 +57,18 @@ export type Database = {
           { foreignKeyName: "reports_segment_id_fkey"; columns: ["segment_id"]; isOneToOne: false; referencedRelation: "segments"; referencedColumns: ["id"] },
         ];
       };
+      profiles: {
+        Row: { avatar_id: number; created_at: string; first_name: string; home_corridor_id: string | null; last_name: string; show_in_ranking: boolean; terms_accepted_at: string; user_id: string; username: string };
+        Insert: { avatar_id?: number; created_at?: string; first_name: string; home_corridor_id?: string | null; last_name: string; show_in_ranking?: boolean; terms_accepted_at?: string; user_id?: string; username: string };
+        Update: { avatar_id?: number; created_at?: string; first_name?: string; home_corridor_id?: string | null; last_name?: string; show_in_ranking?: boolean; terms_accepted_at?: string; user_id?: string; username?: string };
+        Relationships: [];
+      };
+      points_ledger: {
+        Row: { amount: number; created_at: string; id: number; reason: string; report_id: string | null; segment_id: string; user_id: string };
+        Insert: never;
+        Update: never;
+        Relationships: [];
+      };
       segment_state: {
         Row: { confidence: Confidence; report_count: number; segment_id: string; status: SegmentStatus; top_type: ReportType | null; updated_at: string };
         Insert: { confidence?: Confidence; report_count?: number; segment_id: string; status?: SegmentStatus; top_type?: ReportType | null; updated_at?: string };
@@ -74,8 +86,14 @@ export type Database = {
         ];
       };
     };
-    Views: { [_ in never]: never };
+    Views: {
+      public_profiles: { Row: { avatar_id: number; username: string }; Relationships: [] };
+      segment_leaderboard_weekly: { Row: { avatar_id: number; points: number; rank: number; segment_id: string; username: string }; Relationships: [] };
+    };
     Functions: {
+      my_balance: { Args: Record<string, never>; Returns: number };
+      my_rank: { Args: { p_segment_id: string }; Returns: { confirmed_reports: number; points: number; rank: number | null }[] };
+      username_available: { Args: { p_username: string }; Returns: string };
       corridor_geojson: { Args: { p_slug: string }; Returns: Json };
       nearest_segment: {
         Args: { p_corridor_id?: string; p_lat: number; p_lng: number };
