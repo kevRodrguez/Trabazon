@@ -17,6 +17,12 @@ const STYLE_URL = "https://tiles.openfreemap.org/styles/liberty";
 const TERRAIN_URL = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
 const LIME = "#C8F23C";
 const CREAM = "#F7F1E3";
+// MapLibre v6 carga su worker como archivo aparte; Turbopack lo sirve como asset con new URL().
+if (typeof window !== "undefined") {
+  try {
+    maplibregl.setWorkerUrl(new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).href);
+  } catch {}
+}
 const PROBLEM = new Set(["lento", "detenido", "cerrado"]);
 
 type MarkerEntry = { marker: Marker; root: Root; el: HTMLButtonElement };
@@ -39,6 +45,10 @@ export function CorridorMap({ slug, segments, selectedId = null, onSelect, userS
   const [follow, setFollow] = useState(false);
   const [hasPos, setHasPos] = useState(false);
 
+  const pad = variant === "full" ? { top: 90, bottom: 280, left: 40, right: 70 } : { top: 50, bottom: 50, left: 50, right: 50 };
+  const padRef = useRef(pad);
+  padRef.current = pad;
+
   const fitAll = useCallback((animate = true) => {
     const map = mapRef.current;
     const fc = fcRef.current;
@@ -46,7 +56,7 @@ export function CorridorMap({ slug, segments, selectedId = null, onSelect, userS
     const coords = fc.features.flatMap((f) => coordsOf(f.geometry));
     const b = boundsOf(coords);
     if (!b) return;
-    map.fitBounds(b, { padding: 50, pitch: 60, bearing: bearingAlong(coords), duration: animate ? 1200 : 0, maxZoom: 15 });
+    map.fitBounds(b, { padding: padRef.current, pitch: 60, bearing: bearingAlong(coords), duration: animate ? 1200 : 0, maxZoom: 15 });
   }, []);
 
   const fitSegment = useCallback((id: string) => {
@@ -56,7 +66,7 @@ export function CorridorMap({ slug, segments, selectedId = null, onSelect, userS
     const coords = coordsOf(f.geometry);
     const b = boundsOf(coords);
     if (!b) return;
-    map.fitBounds(b, { padding: 70, pitch: 60, bearing: bearingAlong(coords), duration: 1200, maxZoom: 16 });
+    map.fitBounds(b, { padding: padRef.current, pitch: 60, bearing: bearingAlong(coords), duration: 1200, maxZoom: 16 });
   }, []);
 
   // Crear el mapa (una vez).
@@ -260,7 +270,7 @@ export function CorridorMap({ slug, segments, selectedId = null, onSelect, userS
 
   return (
     <div className={`relative overflow-hidden bg-map ${height} ${className ?? ""}`}>
-      <div ref={containerRef} className="absolute inset-0" />
+      <div ref={containerRef} style={{ position: "absolute", inset: 0 }} />
       {!ready && !failed && (
         <div className="pointer-events-none absolute inset-0 grid place-items-center text-sm font-bold text-cream">{t("common.loading")}</div>
       )}
